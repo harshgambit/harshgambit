@@ -1,14 +1,14 @@
 <div align="center">
 
 <!-- HERO BANNER: LINKS DIRECTLY TO YOUR 3D CHESSBOARD -->
-<a href="https://harshgambit.vercel.app">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:09090b&height=180§ion=header&text=HARSHGAMBIT%20//%203D&fontSize=46&fontColor=38bdf8&fontAlignY=45&desc=CLICK%20TO%20ENTER%20INTERACTIVE%20CHESSBOARD%20WORLD%20↗&descSize=14&descColor=a1a1aa&descAlignY=72" width="100%" alt="Enter 3D Portfolio" />
+<a href="https://harshgambit-3d.vercel.app">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:09090b&height=180§ion=header&text=HARSHGAMBIT%20//%203D&fontSize=46&fontColor=38bdf8&fontAlignY=45&desc=CLICK%20TO%20[...]
 </a>
 
 <br/>
 
 [![FIDE ID](https://img.shields.io/badge/FIDE_ID-537048953-09090b?style=for-the-badge&logo=lichess&logoColor=38bdf8&labelColor=050505)](https://ratings.fide.com/profile/537048953)
-[![Live 3D Engine](https://img.shields.io/badge/3D_PORTFOLIO-LAUNCH_WEBGL-38bdf8?style=for-the-badge&logo=threedotjs&logoColor=050505&labelColor=050505)](https://harshgambit.vercel.app)
+[![Live 3D Engine](https://img.shields.io/badge/3D_PORTFOLIO-LAUNCH_WEBGL-38bdf8?style=for-the-badge&logo=threedotjs&logoColor=050505&labelColor=050505)](https://harshgambit-3d.vercel.app)
 [![Stack](https://img.shields.io/badge/SYSTEMS-NEXT.JS_%7C_R3F_%7C_PYTHON_%7C_C++-e4e4e7?style=for-the-badge&labelColor=050505)](https://github.com/harshgambit)
 
 </div>
@@ -17,7 +17,7 @@
 
 ### `01 // ISOMETRIC CONTRIBUTION SKYLINE`
 <div align="center">
-  <a href="https://harshgambit.vercel.app">
+  <a href="https://harshgambit-3d.vercel.app">
     <img src="./profile-3d.svg" width="100%" alt="3D Contribution Skyline" />
   </a>
 </div>
