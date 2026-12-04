@@ -1,144 +1,75 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:030712,35:101B3D,70:263B78,100:542B79&text=HARSHVARDHAN&fontColor=EAF2FF&fontSize=48&fontAlignY=36&desc=DEVELOPER%20%E2%80%A2%20FOUNDER%20%E2%80%A2%20CHESS%20PLAYER&descAlignY=58&descSize=15&animation=twinkling" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=9CC7FF¢er=true&vCenter=true&width=700&lines=Building+ideas+into+technology.;Exploring+Web%2C+Cloud%2C+Cybersecurity+%26+AI.;Thinking+in+systems.+Playing+in+64+squares.;Building+Binary+Battalion." />
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=harshgambit&style=for-the-badge&color=354C91&label=PROFILE+VISITORS"/>
-  <a href="https://github.com/harshgambit?tab=followers">
-    <img src="https://img.shields.io/github/followers/harshgambit?style=for-the-badge&color=354C91&labelColor=030712"/>
-  </a>
-  <a href="https://harshgambit-3d.vercel.app/">
-    <img src="https://img.shields.io/badge/3D_CHESSBOARD-LAUNCH_LIVE_↗-9CC7FF?style=for-the-badge&logo=threedotjs&logoColor=030712&labelColor=030712"/>
-  </a>
-</p>
-
-</div>
-
----
-
-## 🌌 ABOUT ME
-
-Hey, I'm **Harshvardhan** — a founder-minded developer exploring technology, product development and innovation.
-
-- ♟️ Explore my **[Interactive 3D Chessboard Portfolio](https://harshgambit-3d.vercel.app/)**
-- 🚀 Building **[Binary Battalion](https://binarybattalion.vercel.app/)**
-- 💻 Exploring Web Development, Cloud, Cybersecurity and AI.
-- 🏆 FIDE-rated chess player (`537048953`) active on Chess.com and Lichess.
-- 🌍 Interested in technology, business and entrepreneurship.
-
-> Think beyond the horizon. Build one move at a time.
-
----
-
-## 🪐 MY TECHNOLOGY UNIVERSE
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,c,cpp,git,github,linux,vercel&theme=dark&perline=7"/>
-</p>
-
----
-
-## 🚀 FEATURED PROJECTS
-
-<div align="center">
-
+<!-- WIDESCREEN ANAMORPHIC TITLE CARD -->
 <a href="https://harshgambit-3d.vercel.app/">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=harshgambit-3d&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0A0A0C,100:000000&height=240§ion=header&text=HARSHGAMBIT&fontSize=58&fontColor=F4F4F5&fontAlignY=44&desc=A%20SYSTEMS%20%26%203D%20ARCHITECTURE%20PRODUCTION%20%E2%80%94%20ENTER%20EXPERIENCE%20%E2%86%97&descSize=12&descColor=71717A&descAlignY=68" width="100%" alt="HARSHGAMBIT // Cinematic Title Card"/>
 </a>
 
-<a href="https://github.com/harshgambit/Metal">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Metal&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF"/>
-</a>
+<br/>
 
-</div>
-
----
-
-## 📡 GITHUB ANALYTICS
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=harshgambit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF&icon_color=9CC7FF"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshgambit&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF"/>
-
-<img src="https://streak-stats.demolab.com?user=harshgambit&theme=tokyonight&hide_border=true&background=050816&ring=9CC7FF&fire=9CC7FF"/>
-
-</div>
-
----
-
-## 🧊 3D CONTRIBUTION GALAXY
-
-<div align="center">
-  <a href="https://harshgambit-3d.vercel.app/">
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Galaxy"/>
-  </a>
-</div>
-
----
-
-## ♟️ CHESS COMMAND CENTER
-
-<div align="center">
-
-<a href="https://ratings.fide.com/profile/537048953">
-  <img src="https://img.shields.io/badge/FIDE_ID-537048953-263B78?style=for-the-badge&logo=chessdotcom&logoColor=white"/>
-</a>
-<a href="https://www.chess.com/member/Colharshvardhan">
-  <img src="https://img.shields.io/badge/CHESS.COM-Colharshvardhan-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white"/>
-</a>
-<a href="https://lichess.org/@/Ltharsh">
-  <img src="https://img.shields.io/badge/LICHESS-Ltharsh-9FCB75?style=for-the-badge&logo=lichess&logoColor=white"/>
-</a>
+<sub><code>DIRECTED BY</code> <b>HARSHVARDHAN VERMA</b>  ·  <code>FIDE</code> <b>537048953</b>  ·  <code>EST.</code> <b>INDORE, IN</b></sub>
 
 <br/><br/>
 
-<!-- CHESS_RATINGS_START -->
-| Time Control | Chess.com (`Colharshvardhan`) | Lichess (`Ltharsh`) |
-|:---|:---:|:---:|
-| ⚡ Bullet | — | — |
-| 🔥 Blitz | — | — |
-| ⏱️ Rapid | — | — |
-| 🏛️ Classical | — | — |
-<!-- CHESS_RATINGS_END -->
-
-</div>
-
----
-
-## 🌍 CONNECT WITH ME
-
-<div align="center">
-
 <a href="https://harshgambit-3d.vercel.app/">
-  <img src="https://img.shields.io/badge/3D_Portfolio-9CC7FF?style=for-the-badge&logo=threedotjs&logoColor=030712"/>
+  <img src="https://img.shields.io/badge/%E2%96%B6%20%20WATCH%20INTERACTIVE%203D%20EXPERIENCE-F4F4F5?style=for-the-badge&logoColor=000000" alt="Launch 3D Experience"/>
 </a>
+ 
 <a href="https://binarybattalion.vercel.app/">
-  <img src="https://img.shields.io/badge/Binary_Battalion-243B78?style=for-the-badge&logo=vercel"/>
-</a>
-<a href="https://github.com/harshgambit">
-  <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://www.chess.com/member/Colharshvardhan">
-  <img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom"/>
-</a>
-<a href="https://lichess.org/@/Ltharsh">
-  <img src="https://img.shields.io/badge/Lichess-9FCB75?style=for-the-badge&logo=lichess"/>
+  <img src="https://img.shields.io/badge/BINARY%20BATTALION-09090B?style=for-the-badge&logo=vercel&logoColor=F4F4F5" alt="Binary Battalion"/>
 </a>
 
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+  <sub><code>ACT I // THE MONOLITH</code></sub>
+  <br/><br/>
+  <a href="https://harshgambit-3d.vercel.app/">
+    <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="Cinematic 3D Contribution Skyline"/>
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <sub><code>ACT II // SELECTED RELEASES</code></sub>
+  <br/><br/>
+
+  <a href="https://harshgambit-3d.vercel.app/">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=harshgambit-3d&theme=dark&bg_color=000000&border_color=27272A&title_color=F4F4F5&text_color=A1A1AA&icon_color=F4F4F5" alt="harshgambit-3d"/>
+  </a>
+   
+  <a href="https://github.com/harshgambit/Metal">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Metal&theme=dark&bg_color=000000&border_color=27272A&title_color=F4F4F5&text_color=A1A1AA&icon_color=F4F4F5" alt="Metal"/>
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <sub><code>ACT III // TELEMETRY & 64 SQUARES</code></sub>
+  <br/><br/>
+
+  <img src="./cinematic-card.svg" width="100%" alt="Cinematic Telemetry & Chess Card"/>
 </div>
 
 ---
 
 <div align="center">
 
-### 🌌 THANKS FOR VISITING MY UNIVERSE
+<!-- CLASSIC MOVIE POSTER BILLING BLOCK -->
+<sub>
+  <code>HARSHGAMBIT PICTURES PRESENTS</code>  <b>A HARSHVARDHAN VERMA PRODUCTION</b>  <code>"THINKING IN SYSTEMS"</code><br/>
+  <code>STACK</code> <b>NEXT.JS · REACT THREE FIBER · TYPESCRIPT · PYTHON · C++ · NODE.JS</b><br/>
+  <code>ARENA</code> <a href="https://www.chess.com/member/Colharshvardhan"><b>CHESS.COM/COLHARSHVARDHAN</b></a>  ·  <a href="https://lichess.org/@/Ltharsh"><b>LICHESS/@/LTHARSH</b></a>  ·  <a href="https://ratings.fide.com/profile/537048953"><b>FIDE 537048953</b></a>
+</sub>
 
-*Stay curious. Make your move. Keep building.*
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving§ion=footer&height=125&color=0:542B79,45:263B78,100:030712&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect§ion=footer&height=90&color=0:000000,50:0A0A0C,100:000000&text=FIN.&fontSize=16&fontColor=52525B&fontAlignY=50" width="100%"/>
 
 </div>
