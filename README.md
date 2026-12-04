@@ -12,6 +12,19 @@
 
 </div>
 
+
+<!-- CINEMATIC SNOWFALL -->
+<div align="center">
+
+  <img
+    src="assets/cinematic-snowfall.gif"
+    width="100%"
+    alt="Cinematic falling snow animation"
+  />
+
+</div>
+
+
 ---
 
 ## ◈ TRANSMISSION // ABOUT ME
