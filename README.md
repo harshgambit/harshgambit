@@ -2,7 +2,7 @@
 
 <img src="./assets/cinematic-header.gif" width="100%" alt="Harshgambit cinematic animated space header">
 
-# HARSHGAMBIT
+
 ### DEVELOPER · FOUNDER · CHESS PLAYER
 
 **Building ideas into technology. Exploring what's next.**
