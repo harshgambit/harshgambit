@@ -2,7 +2,7 @@
 
 <!-- HERO BANNER: LINKS DIRECTLY TO YOUR 3D CHESSBOARD -->
 <a href="https://harshgambit-3d.vercel.app">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:09090b&height=180§ion=header&text=HARSHGAMBIT%20//%203D&fontSize=46&fontColor=38bdf8&fontAlignY=45&desc=CLICK%20TO%20[...]
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:09090b&height=180§ion=header&text=HARSHGAMBIT%20//%203D&fontSize=46&fontColor=38bdf8&fontAlignY=45&desc=CLICK%20TO%20ENTER%20INTERACTIVE%20CHESSBOARD%20WORLD%20↗&descSize=14&descColor=a1a1aa&descAlignY=72" width="100%" alt="Enter 3D Portfolio" />
 </a>
 
 <br/>
