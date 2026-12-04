@@ -1,161 +1,126 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:030712,35:101B3D,70:263B78,100:542B79&text=HARSHVARDHAN&fontColor=EAF2FF&fontSize=48&fontAlignY=36&desc=DEVELOPER%20%E2%80%A2%20FOUNDER%20%E2%80%A2%20CHESS%20PLAYER&descAlignY=58&descSize=15&animation=twinkling" width="100%"/>
+<img src="assets/cinematic-hero.svg" width="100%" alt="Harsh Vardhan — cinematic developer profile" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=9CC7FF&center=true&vCenter=true&width=700&lines=Building+ideas+into+technology.;Exploring+Web%2C+Cloud%2C+Cybersecurity+%26+AI.;Thinking+in+systems.+Playing+in+64+squares.;Building+Binary+Battalion." />
+<br/>
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=harshgambit&style=for-the-badge&color=354C91&label=PROFILE+VISITORS"/>
-<a href="https://github.com/harshgambit?tab=followers">
-<img src="https://img.shields.io/github/followers/harshgambit?style=for-the-badge&color=354C91&labelColor=030712"/>
-</a>
-</p>
+<a href="https://github.com/harshgambit"><img src="https://img.shields.io/badge/GITHUB-HARSHGAMBIT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://binarybattalion.vercel.app/"><img src="https://img.shields.io/badge/BUILDING-BINARY%20BATTALION-22D3EE?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+<a href="https://www.chess.com/member/Colharshvardhan"><img src="https://img.shields.io/badge/CHESS.COM-COLHARSHVARDHAN-7CDAA5?style=for-the-badge" /></a>
+<a href="https://lichess.org/@/Ltharsh"><img src="https://img.shields.io/badge/LICHESS-LTHARSH-F5C66B?style=for-the-badge&logo=lichess&logoColor=black" /></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=2800&pause=900&color=9DEBFF&center=true&vCenter=true&width=720&lines=Founder+%7C+Developer+%7C+Builder;Turning+ideas+into+useful+technology;Web+%C2%B7+Cloud+%C2%B7+Cybersecurity+%C2%B7+AI" alt="Animated introduction" />
 
 </div>
 
 ---
 
-## 🌌 ABOUT ME
+## 00 / THE PERSON BEHIND THE CODE
 
-Hey, I'm **Harshvardhan** — a founder-minded developer exploring technology, product development and innovation.
+I'm **Harsh Vardhan** — a founder and technology enthusiast building practical digital products, experimenting with software, and learning by shipping.
 
-- 🚀 Building [Binary Battalion](https://binarybattalion.vercel.app/)
-- 💻 Exploring Web Development, Cloud, Cybersecurity and AI.
-- ♟️ Chess player on Chess.com and Lichess.
-- 🌍 Interested in technology, business and entrepreneurship.
-- 🔭 Always learning and building something new.
+My current focus is building **Binary Battalion**, a technology venture exploring web development, cloud, and cybersecurity.
 
-> Think beyond the horizon. Build one move at a time.
-
----
-
-## 🪐 MY TECHNOLOGY UNIVERSE
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,flutter,git,github,linux,vercel&theme=dark&perline=7"/>
-</p>
+- **Building:** [Binary Battalion](https://binarybattalion.vercel.app/)
+- **Exploring:** Full-stack development, cloud infrastructure, cybersecurity, and AI
+- **Approach:** Learn deeply. Build carefully. Ship useful things.
+- **Beyond code:** Chess, science, and ambitious experiments.
 
 ---
 
-## 🚀 MY PROJECTS
+## 01 / CURRENT TRANSMISSION
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### BINARY BATTALION
+A technology venture focused on turning ideas into reliable digital experiences.
+
+**Focus areas**
+- Web development
+- Cloud solutions
+- Cybersecurity
+
+<a href="https://binarybattalion.vercel.app/">OPEN PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### THE BUILDER'S MINDSET
+I enjoy exploring how systems work, connecting ideas across disciplines, and creating things that solve real problems.
+
+**Currently exploring**
+- Full-stack product engineering
+- AI-assisted workflows
+- Scientific visualisation
+
+</td>
+</tr>
+</table>
+
+---
+
+## 02 / TECHNICAL UNIVERSE
 
 <div align="center">
 
-<a href="https://github.com/harshgambit/Harshgambit">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Harshgambit&theme=tokyonight&hide_border=true&bg_color=050816"/>
-</a>
-
-<a href="https://github.com/harshgambit/Metal">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshgambit&repo=Metal&theme=tokyonight&hide_border=true&bg_color=050816"/>
-</a>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,flutter,dart,git,github,vscode&perline=7" alt="Technology icons" />
 
 </div>
 
 ---
 
-## 📡 GITHUB ANALYTICS
+## 03 / LIVE TELEMETRY
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=harshgambit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF&icon_color=9CC7FF"/>
+<img src="assets/github-stats.svg" width="100%" alt="Live GitHub profile statistics" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshgambit&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=9CC7FF"/>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=harshgambit&theme=tokyonight&hide_border=true&background=050816&ring=9CC7FF&fire=9CC7FF"/>
+<img src="assets/chesscom-stats.svg" width="49%" alt="Chess.com live statistics" />
+<img src="assets/lichess-stats.svg" width="49%" alt="Lichess live statistics" />
 
 </div>
 
 ---
 
-## 🧊 3D CONTRIBUTION GALAXY
+## 04 / CONTRIBUTION CONSTELLATION
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph" />
 
 </div>
 
 ---
 
-# ♟️ CHESS COMMAND CENTER
+## 05 / CHESS ARENA
 
 <div align="center">
 
-### ♔ CHESS.COM
-
-<a href="https://www.chess.com/member/Colharshvardhan">
-
-<img src="https://img.shields.io/badge/CHESS.COM-Colharshvardhan-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white"/>
-
-</a>
-
-<a href="https://www.chess.com/member/Colharshvardhan">
-<img src="https://www.chess.com/emboard?id=Colharshvardhan" width="300" alt="Chess.com profile"/>
-</a>
-
-### ♞ LICHESS
-
-<a href="https://lichess.org/@/Ltharsh">
-
-<img src="https://img.shields.io/badge/LICHESS-Ltharsh-9FCB75?style=for-the-badge&logo=lichess&logoColor=white"/>
-
-</a>
-
-<a href="https://lichess.org/@/Ltharsh">
-<img src="https://lichess.org/@/Ltharsh.png" width="300" alt="Lichess profile"/>
-</a>
+<a href="https://www.chess.com/member/Colharshvardhan">CHESS.COM · COLHARSHVARDHAN ↗</a>
+&nbsp;&nbsp; ◈ &nbsp;&nbsp;
+<a href="https://lichess.org/@/Ltharsh">LICHESS · LTHARSH ↗</a>
 
 </div>
 
-### ♟️ LIVE CHESS RATINGS
-
-<div align="center">
-
-| Time Control | Chess.com | Lichess |
-|:---|:---:|:---:|
-| Bullet | Live API | Live API |
-| Blitz | Live API | Live API |
-| Rapid | Live API | Live API |
-| Classical | Live API | Live API |
-
-</div>
-
-*Chess ratings require the automated statistics workflow below. These labels are not actual rating values.*
+I enjoy chess for the same reason I enjoy engineering: pattern recognition, patience, calculation, and learning from every move.
 
 ---
 
-## 🌍 CONNECT WITH ME
+## 06 / ESTABLISH CONTACT
 
 <div align="center">
 
-<a href="https://github.com/harshgambit">
-<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://github.com/harshgambit"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github" /></a>
+<a href="https://binarybattalion.vercel.app/"><img src="https://img.shields.io/badge/Binary_Battalion-Explore-0E7490?style=for-the-badge&logo=vercel" /></a>
 
-<a href="https://binarybattalion.vercel.app/">
-<img src="https://img.shields.io/badge/Binary_Battalion-243B78?style=for-the-badge&logo=vercel"/>
-</a>
+<br/><br/>
 
-<a href="https://www.chess.com/member/Colharshvardhan">
-<img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom"/>
-</a>
-
-<a href="https://lichess.org/@/Ltharsh">
-<img src="https://img.shields.io/badge/Lichess-9FCB75?style=for-the-badge&logo=lichess"/>
-</a>
+<sub>DESIGNED AS A WORK IN PROGRESS · UPDATED AUTOMATICALLY · BUILT WITH CURIOSITY</sub>
 
 </div>
-
----
-
-<div align="center">
-
-### 🌌 THANKS FOR VISITING MY UNIVERSE
-
-*Stay curious. Make your move. Keep building.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=125&color=0:542B79,45:263B78,100:030712&animation=twinkling" width="100%"/>
-
-</div>
-
