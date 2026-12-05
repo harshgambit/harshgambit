@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://binarybattalion.vercel.app/"><img src="https://img.shields.io/badge/BINARY_BATTALION-54E4CF?style=for-the-badge&labelColor=071A2B" alt="Binary Battalion"/></a>
-  <a href="https://harshvardhan-eta.vercel.app/"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-75D9F2?style=for-the-badge&labelColor=071A2B" alt="Visit my portfolio"/></a>
+  <a href="https://harshvardhan-verma.vercel.app/"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-75D9F2?style=for-the-badge&labelColor=071A2B" alt="Visit my portfolio"/></a>
 </p>
 
 *Founder · Developer · Technology Enthusiast*
@@ -69,7 +69,7 @@ I'm Harshvardhan — a founder and developer interested in building useful digit
 <div align="center">
 
 <a href="https://binarybattalion.vercel.app/"><strong>Binary Battalion ↗</strong></a> &nbsp; · &nbsp;
-<a href="https://harshvardhan-eta.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+<a href="https://harshvardhan-verma.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
 <a href="https://github.com/harshgambit"><strong>GitHub ↗</strong></a>
 
 <br/><br/>
