@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t">
+<title id="t">Harshvardhan profile terminal</title>
+<rect x="1" y="1" width="898" height="298" rx="16" fill="#101214" stroke="#6f5b37"/>
+<rect x="1" y="1" width="898" height="42" rx="16" fill="#1b1d1f"/><path d="M1 42H899" stroke="#39332a"/>
+<circle cx="25" cy="22" r="5" fill="#bd765f"/><circle cx="45" cy="22" r="5" fill="#c6a56b"/><circle cx="65" cy="22" r="5" fill="#78947a"/>
+<text x="90" y="27" fill="#bcb4a5" font-family="monospace" font-size="13">harsh@github: ~</text>
+<g font-family="monospace" font-size="19">
+ <text x="34" y="86" fill="#c6a56b">$ whoami</text>
+ <text x="34" y="119" fill="#f0eadf">Harshvardhan</text>
+ <text x="34" y="157" fill="#c6a56b">$ focus --current</text>
+ <text x="34" y="190" fill="#c8c2b6">Software · AI · Cloud · Product building</text>
+ <text x="34" y="228" fill="#c6a56b">$ status</text>
+ <text x="34" y="261" fill="#c8c2b6">Turning ideas into useful technology</text>
+</g>
+<rect x="34" y="270" width="11" height="18" fill="#c6a56b"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
