@@ -1,16 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t">
 <title id="t">Harshvardhan profile terminal</title>
-<rect x="1" y="1" width="898" height="298" rx="16" fill="#101214" stroke="#6f5b37"/>
-<rect x="1" y="1" width="898" height="42" rx="16" fill="#1b1d1f"/><path d="M1 42H899" stroke="#39332a"/>
-<circle cx="25" cy="22" r="5" fill="#bd765f"/><circle cx="45" cy="22" r="5" fill="#c6a56b"/><circle cx="65" cy="22" r="5" fill="#78947a"/>
-<text x="90" y="27" fill="#bcb4a5" font-family="monospace" font-size="13">harsh@github: ~</text>
-<g font-family="monospace" font-size="19">
- <text x="34" y="86" fill="#c6a56b">$ whoami</text>
- <text x="34" y="119" fill="#f0eadf">Harshvardhan</text>
- <text x="34" y="157" fill="#c6a56b">$ focus --current</text>
- <text x="34" y="190" fill="#c8c2b6">Software · AI · Cloud · Product building</text>
- <text x="34" y="228" fill="#c6a56b">$ status</text>
- <text x="34" y="261" fill="#c8c2b6">Turning ideas into useful technology</text>
-</g>
-<rect x="34" y="270" width="11" height="18" fill="#c6a56b"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061526"/><stop offset="1" stop-color="#0d2c3b"/></linearGradient><linearGradient id="a"><stop stop-color="#39dfc1"/><stop offset="1" stop-color="#6acfff"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="298" rx="16" fill="url(#bg)" stroke="#286477"/>
+<path d="M2 44H898" stroke="#2a6474"/><rect x="1" y="1" width="898" height="42" rx="16" fill="#0b2031"/>
+<circle cx="25" cy="22" r="5" fill="#ff7b83"/><circle cx="45" cy="22" r="5" fill="#f6cf76"/><circle cx="65" cy="22" r="5" fill="#45d9b7"/>
+<text x="90" y="27" fill="#a9cbd5" font-family="monospace" font-size="13">harsh@github: ~</text>
+<g font-family="monospace" font-size="19"><text x="34" y="86" fill="#5ce4cf">$ whoami</text><text x="34" y="119" fill="#f0fbff">Harshvardhan</text><text x="34" y="157" fill="#5ce4cf">$ focus --current</text><text x="34" y="190" fill="#c5e1e9">Software · AI · Cloud · Product building</text><text x="34" y="228" fill="#5ce4cf">$ status</text><text x="34" y="261" fill="#c5e1e9">Founder, Binary Battalion — building useful technology</text></g>
+<rect x="34" y="270" width="11" height="18" fill="url(#a)"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
 </svg>
