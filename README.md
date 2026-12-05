@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/profile-header.png" width="100%" alt="Harshvardhan — Founder, Binary Battalion" />
+</p>
 <div align="center">
 
 <img src="assets/profile-header.gif" width="100%" alt="Animated aurora video header with Harshvardhan and Binary Battalion"/>
