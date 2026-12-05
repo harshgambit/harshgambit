@@ -41,15 +41,14 @@ I'm Harshvardhan — a founder and developer interested in building useful digit
 
 <div align="center">
 
-<a href="https://www.chess.com/games/archive/Colharshvardhan">
-  <img src="https://img.shields.io/badge/OPEN_MY_CHESS.COM_MATCHES-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Open Chess.com game archive"/>
+<a href="https://www.chess.com/game/live/109876355371?username=colharshvardhan&move=0">
+  <img src="assets/featured-chess-game.svg" width="100%" alt="Featured Chess.com match replay — game 109876355371"/>
 </a>
 
-**Player:** [Colharshvardhan](https://www.chess.com/member/Colharshvardhan)
+**Player:** [Colharshvardhan](https://www.chess.com/member/Colharshvardhan)  
+**Featured game:** [Watch the full match replay ↗](https://www.chess.com/game/live/109876355371?username=colharshvardhan&move=0)
 
 </div>
-
-*My Chess.com games and match archive. The featured replay can be set to a specific game once its game URL is added.*
 
 ### `harsh@github:~$ building --now`
 
