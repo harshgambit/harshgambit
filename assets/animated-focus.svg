@@ -1,10 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-labelledby="t">
-<title id="t">Animated technology focus strip</title>
-<defs><linearGradient id="bg"><stop stop-color="#111315"/><stop offset="1" stop-color="#201b13"/></linearGradient><linearGradient id="gold"><stop stop-color="#8b7040"/><stop offset=".5" stop-color="#f0d59a"/><stop offset="1" stop-color="#a8874e"/></linearGradient></defs>
-<rect x="1" y="1" width="998" height="98" rx="14" fill="url(#bg)" stroke="#6e5936"/>
-<g font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="2" fill="#e9e1d3">
- <g><text x="0" y="57">WEB DEVELOPMENT</text><text x="245" y="57" fill="#c6a56b">✦</text><text x="290" y="57">AI & AUTOMATION</text><text x="520" y="57" fill="#c6a56b">✦</text><text x="565" y="57">CLOUD & DEVOPS</text><text x="780" y="57" fill="#c6a56b">✦</text><text x="825" y="57">CYBERSECURITY</text>
- <animateTransform attributeName="transform" type="translate" values="0 0;-22 0;0 0" dur="7s" repeatCount="indefinite"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-labelledby="title desc">
+<title id="title">Binary Battalion technology focus areas</title>
+<desc id="desc">Aurora-themed animated cards for software development, backend, AI, cloud and cybersecurity.</desc>
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07182a"/><stop offset=".55" stop-color="#0b2638"/><stop offset="1" stop-color="#102d3a"/></linearGradient>
+ <linearGradient id="aurora"><stop stop-color="#36e0c0"/><stop offset=".48" stop-color="#65cfff"/><stop offset="1" stop-color="#8b8cff"/></linearGradient>
+ <linearGradient id="sweep"><stop stop-color="#36e0c0" stop-opacity="0"/><stop offset=".5" stop-color="#8df5e5" stop-opacity=".7"/><stop offset="1" stop-color="#65cfff" stop-opacity="0"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect x="1" y="1" width="998" height="174" rx="18" fill="url(#panel)" stroke="#286477" stroke-opacity=".9"/>
+<path d="M-40 40 C150 -5 240 95 420 38 S720 5 1040 48" fill="none" stroke="#39d8c2" stroke-opacity=".18" stroke-width="20" filter="url(#glow)"/>
+<path d="M-40 40 C150 -5 240 95 420 38 S720 5 1040 48" fill="none" stroke="url(#aurora)" stroke-opacity=".5" stroke-width="2">
+ <animate attributeName="stroke-dasharray" values="1 18;16 8;1 18" dur="8s" repeatCount="indefinite"/>
+</path>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="1.2" text-anchor="middle">
+ <g><rect x="22" y="62" width="178" height="70" rx="12" fill="#0b2031" stroke="#277b83"/><text x="111" y="103" fill="#e8fbff">WEB DEVELOPMENT</text></g>
+ <g><rect x="216" y="62" width="178" height="70" rx="12" fill="#0b2031" stroke="#277b83"/><text x="305" y="103" fill="#e8fbff">BACKEND &amp; DATA</text></g>
+ <g><rect x="410" y="62" width="178" height="70" rx="12" fill="#0b2031" stroke="#277b83"/><text x="499" y="103" fill="#e8fbff">AI &amp; AUTOMATION</text></g>
+ <g><rect x="604" y="62" width="178" height="70" rx="12" fill="#0b2031" stroke="#277b83"/><text x="693" y="103" fill="#e8fbff">CLOUD &amp; DEVOPS</text></g>
+ <g><rect x="798" y="62" width="180" height="70" rx="12" fill="#0b2031" stroke="#277b83"/><text x="888" y="103" fill="#e8fbff">CYBERSECURITY</text></g>
 </g>
-<path d="M40 78 H960" stroke="#b99a5c" stroke-opacity=".2"/><path d="M40 78 H170" stroke="url(#gold)" stroke-width="2"><animate attributeName="x1" values="40;830;40" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="170;960;170" dur="6s" repeatCount="indefinite"/></path>
+<rect x="-180" y="58" width="150" height="82" fill="url(#sweep)" opacity=".65"><animate attributeName="x" values="-180;1030;-180" dur="7s" repeatCount="indefinite"/></rect>
+<path d="M24 151 H976" stroke="#4bdcc8" stroke-opacity=".25"/>
+<path d="M24 151 H170" stroke="url(#aurora)" stroke-width="2" stroke-linecap="round"><animate attributeName="x1" values="24;830;24" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="170;976;170" dur="6s" repeatCount="indefinite"/></path>
 </svg>
