@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-labelledby="t">
+<title id="t">Animated technology focus strip</title>
+<defs><linearGradient id="bg"><stop stop-color="#111315"/><stop offset="1" stop-color="#201b13"/></linearGradient><linearGradient id="gold"><stop stop-color="#8b7040"/><stop offset=".5" stop-color="#f0d59a"/><stop offset="1" stop-color="#a8874e"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="98" rx="14" fill="url(#bg)" stroke="#6e5936"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="2" fill="#e9e1d3">
+ <g><text x="0" y="57">WEB DEVELOPMENT</text><text x="245" y="57" fill="#c6a56b">✦</text><text x="290" y="57">AI & AUTOMATION</text><text x="520" y="57" fill="#c6a56b">✦</text><text x="565" y="57">CLOUD & DEVOPS</text><text x="780" y="57" fill="#c6a56b">✦</text><text x="825" y="57">CYBERSECURITY</text>
+ <animateTransform attributeName="transform" type="translate" values="0 0;-22 0;0 0" dur="7s" repeatCount="indefinite"/></g>
+</g>
+<path d="M40 78 H960" stroke="#b99a5c" stroke-opacity=".2"/><path d="M40 78 H170" stroke="url(#gold)" stroke-width="2"><animate attributeName="x1" values="40;830;40" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="170;960;170" dur="6s" repeatCount="indefinite"/></path>
+</svg>
