@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/profile-header.svg" width="100%" alt="Harshvardhan — Founder, Developer and Technology Enthusiast"/>
+<img src="assets/profile-header.svg" width="100%" alt="Harshvardhan — Founder of Binary Battalion"/>
 
 <p>
-  <a href="https://harshvardhan-eta.vercel.app/"><img src="https://img.shields.io/badge/✦_VISIT_MY_PORTFOLIO-C6A56B?style=for-the-badge&labelColor=17191B" alt="Visit my portfolio"/></a>
-  <a href="https://github.com/harshgambit"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://binarybattalion.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_BINARY_BATTALION-C6A56B?style=for-the-badge&labelColor=17191B" alt="Binary Battalion"/></a>
+  <a href="https://harshvardhan-eta.vercel.app/"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-E8E2D6?style=for-the-badge&labelColor=17191B" alt="Visit my portfolio"/></a>
 </p>
 
-*Founder-minded builder turning ideas into useful digital products.*
+*Founder · Developer · Technology Enthusiast*
 
 </div>
 
@@ -15,9 +15,27 @@
 
 ### `harsh@github:~$ whoami`
 
-<img src="assets/profile-terminal.svg" width="100%" alt="Animated terminal-style introduction"/>
+<img src="assets/profile-terminal.svg" width="100%" alt="Animated terminal introduction"/>
 
-I'm Harshvardhan — a founder, developer and technology enthusiast. I enjoy building digital products, exploring emerging technologies and solving real-world problems through code.
+I'm Harshvardhan — a founder and developer interested in building useful digital products, exploring emerging technologies and solving real-world problems through code. I work across software, AI and automation, cloud infrastructure and product development.
+
+### `harsh@github:~$ company --about`
+
+<div align="center">
+  <a href="https://binarybattalion.vercel.app/"><img src="assets/binary-battalion.svg" width="100%" alt="Animated Binary Battalion company card"/></a>
+</div>
+
+**[Binary Battalion](https://binarybattalion.vercel.app/)** is the software and technology company I'm building. Its direction spans:
+
+<div align="center">
+  <img src="assets/animated-focus.svg" width="100%" alt="Animated technology focus areas"/>
+</div>
+
+- **Web & software development** — modern websites, applications and digital products.
+- **Backend & databases** — APIs, data architecture and reliable application systems.
+- **AI & automation** — practical AI-powered workflows and intelligent tools.
+- **Cloud & DevOps** — deployment, infrastructure and scalable systems.
+- **Cybersecurity** — secure-by-design thinking and application security.
 
 ### `harsh@github:~$ activity --year`
 
@@ -44,7 +62,7 @@ I'm Harshvardhan — a founder, developer and technology enthusiast. I enjoy bui
 
 | Project | Focus |
 |---|---|
-| **Binary Battalion** | Software development, web, cloud and technology initiatives |
+| **Binary Battalion** | Software development, web, AI automation, cloud and technology services |
 | **CareerMap** | Career discovery and planning product concept |
 
 ### `harsh@github:~$ chess --profiles`
@@ -60,12 +78,15 @@ I'm Harshvardhan — a founder, developer and technology enthusiast. I enjoy bui
 
 <div align="center">
 
+<a href="https://binarybattalion.vercel.app/"><strong>Binary Battalion ↗</strong></a> &nbsp; · &nbsp;
 <a href="https://harshvardhan-eta.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-<a href="https://github.com/harshgambit"><strong>GitHub ↗</strong></a> &nbsp; · &nbsp;
-<a href="https://www.chess.com/member/Colharshvardhan"><strong>Chess.com ↗</strong></a> &nbsp; · &nbsp;
-<a href="https://lichess.org/@/Ltharsh"><strong>Lichess ↗</strong></a>
+<a href="https://github.com/harshgambit"><strong>GitHub ↗</strong></a>
 
 <br/><br/>
-<sub>DESIGNED TO BUILD. BUILT TO KEEP LEARNING.</sub>
+<a href="https://www.chess.com/member/Colharshvardhan">Chess.com</a> &nbsp; · &nbsp;
+<a href="https://lichess.org/@/Ltharsh">Lichess</a>
+
+<br/><br/>
+<sub>BUILDING BINARY BATTALION · BUILDING WHAT'S NEXT</sub>
 
 </div>
