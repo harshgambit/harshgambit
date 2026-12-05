@@ -1,29 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title">
 <title id="title">Binary Battalion — software and technology company</title>
-<defs>
- <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101214"/><stop offset="1" stop-color="#252016"/></linearGradient>
- <linearGradient id="g"><stop stop-color="#8b7040"/><stop offset=".5" stop-color="#f0d59a"/><stop offset="1" stop-color="#a8874e"/></linearGradient>
- <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
-</defs>
-<rect x="1" y="1" width="998" height="278" rx="18" fill="url(#b)" stroke="#6e5936"/>
-<circle cx="820" cy="138" r="96" fill="#c6a56b" opacity=".08" filter="url(#soft)"/>
-<g transform="translate(820 138)" fill="none" stroke="url(#g)" stroke-width="2">
- <circle r="78" stroke-dasharray="5 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/></circle>
- <ellipse rx="42" ry="78" transform="rotate(60)"><animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="24s" repeatCount="indefinite"/></ellipse>
- <ellipse rx="42" ry="78" transform="rotate(-60)"><animateTransform attributeName="transform" type="rotate" from="-60" to="-420" dur="28s" repeatCount="indefinite"/></ellipse>
- <circle r="10" fill="#c6a56b" fill-opacity=".85" stroke="none"><animate attributeName="r" values="7;12;7" dur="2.5s" repeatCount="indefinite"/></circle>
-</g>
-<g stroke="#b99a5c" stroke-opacity=".45" fill="none">
- <path d="M590 70 H700 L742 112"/><path d="M590 210 H700 L742 168"/><path d="M890 138 H970"/>
- <circle cx="700" cy="70" r="3" fill="#d8bb7e"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
- <circle cx="700" cy="210" r="3" fill="#d8bb7e"><animate attributeName="opacity" values="1;.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
-</g>
-<g font-family="Segoe UI,Arial,sans-serif">
- <text x="54" y="66" fill="#b99a5c" font-size="14" letter-spacing="5">THE COMPANY I'M BUILDING</text>
- <text x="50" y="123" fill="#f4efe4" font-size="43" font-weight="700">BINARY BATTALION</text>
- <text x="54" y="161" fill="#d4cbbb" font-size="18">Software development · AI automation · Cloud technology</text>
- <text x="54" y="195" fill="#a99f8d" font-size="15">Building digital products and practical technology solutions.</text>
- <text x="54" y="239" fill="#c6a56b" font-size="13" letter-spacing="3">WEB  /  BACKEND  /  AI  /  DEVOPS  /  CYBERSECURITY</text>
-</g>
-<path d="M54 255 H520" stroke="url(#g)" stroke-width="2" stroke-dasharray="470" stroke-dashoffset="470"><animate attributeName="stroke-dashoffset" from="470" to="0" dur="4s" repeatCount="indefinite"/></path>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061526"/><stop offset="1" stop-color="#103346"/></linearGradient><linearGradient id="a"><stop stop-color="#35dfbd"/><stop offset=".55" stop-color="#64d3f5"/><stop offset="1" stop-color="#8997ff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect x="1" y="1" width="998" height="278" rx="18" fill="url(#b)" stroke="#286477"/>
+<path d="M590 55 C690 5 760 120 850 65 S950 30 1030 85" fill="none" stroke="#42e2c5" stroke-width="18" stroke-opacity=".12" filter="url(#glow)"/>
+<g transform="translate(820 138)" fill="none" stroke="url(#a)" stroke-width="2"><circle r="78" stroke-dasharray="5 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/></circle><ellipse rx="42" ry="78" transform="rotate(60)"><animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="24s" repeatCount="indefinite"/></ellipse><ellipse rx="42" ry="78" transform="rotate(-60)"><animateTransform attributeName="transform" type="rotate" from="-60" to="-420" dur="28s" repeatCount="indefinite"/></ellipse><circle r="10" fill="#54e4d0" stroke="none"><animate attributeName="r" values="7;12;7" dur="2.5s" repeatCount="indefinite"/></circle></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="54" y="66" fill="#63e6d2" font-size="14" letter-spacing="5">THE COMPANY I'M BUILDING</text><text x="50" y="123" fill="#f0fbff" font-size="43" font-weight="700">BINARY BATTALION</text><text x="54" y="161" fill="#c6e2eb" font-size="18">Software development · AI automation · Cloud technology</text><text x="54" y="195" fill="#9bbbc8" font-size="15">Building digital products and practical technology solutions.</text><text x="54" y="239" fill="#62ddcf" font-size="13" letter-spacing="3">WEB / BACKEND / AI / DEVOPS / CYBERSECURITY</text></g>
+<path d="M54 255 H520" stroke="url(#a)" stroke-width="2" stroke-dasharray="470" stroke-dashoffset="470"><animate attributeName="stroke-dashoffset" from="470" to="0" dur="4s" repeatCount="indefinite"/></path>
 </svg>
