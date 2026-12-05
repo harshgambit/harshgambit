@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="t">
+<title id="t">Featured Chess.com live game — 109876355371</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111416"/><stop offset="1" stop-color="#252016"/></linearGradient><linearGradient id="gold"><stop stop-color="#987744"/><stop offset=".5" stop-color="#f1d69b"/><stop offset="1" stop-color="#aa8952"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="228" rx="18" fill="url(#bg)" stroke="#80683e"/>
+<g transform="translate(760 115)" opacity=".95">
+ <rect x="-94" y="-84" width="168" height="168" rx="8" fill="#d8c49d"/>
+ <g fill="#725b3b"><path d="M-94-84h42v42h-42zM-10-84h42v42h-42zM-94 0h42v42h-42zM-10 0h42v42h-42zM-52-42h42v42h-42zM32-42h42v42H32zM-52 42h42v42h-42zM32 42h42v42H32z"/></g>
+ <g fill="#f4ead6" font-size="36" text-anchor="middle" font-family="serif"><text x="-73" y="-48">♜</text><text x="-31" y="-48">♞</text><text x="11" y="-48">♝</text><text x="53" y="-48">♛</text><text x="-73" y="36">♙</text><text x="-31" y="78">♘</text><text x="11" y="36">♗</text><text x="53" y="78">♕</text></g>
+ <circle r="105" fill="none" stroke="#c6a56b" stroke-opacity=".4" stroke-dasharray="4 10"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="35s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="54" y="55" fill="#c6a56b" font-size="14" letter-spacing="5">FEATURED CHESS.COM GAME</text>
+ <text x="50" y="111" fill="#f4efe4" font-size="38" font-weight="700">LIVE MATCH REPLAY</text>
+ <text x="54" y="148" fill="#c9c1b2" font-size="18">Colharshvardhan · Game ID 109876355371</text>
+ <text x="54" y="190" fill="#c6a56b" font-size="15" letter-spacing="2">OPEN THE GAME · REVIEW THE MOVES</text>
+ <circle cx="458" cy="185" r="5" fill="#c6a56b"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
+</g></svg>
